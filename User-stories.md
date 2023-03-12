@@ -24,7 +24,7 @@ L'ensemble de user stories présentes sont liées à un utilisateur défini dans
 
 - ### [US 10](/AlexandreDoneux/TFE/issues/10) : En tant qu'utilisateur inscrit, j'aimerais lier ma sonde à mon compte de manière sécurisée pour empêcher quelqu'un d'autre d'envoyer des données sur mon compte.
 
-- ### [US 1]1(/AlexandreDoneux/TFE/issues/11) : En tant qu'utilisateur inscrit, j'aimerais transférer les données récupérées par la sonde vers la base de données pour les visualiser.
+- ### [US 11](/AlexandreDoneux/TFE/issues/11) : En tant qu'utilisateur inscrit, j'aimerais transférer les données récupérées par la sonde vers la base de données pour les visualiser.
 
 - ### [US 12](/AlexandreDoneux/TFE/issues/12) : En tant qu'utilisateur inscrit, j'aimerais transférer de manière sécurisée les données récupérées par la sonde vers la base de données pour garantir la confidentialité des données récoltées.
 
