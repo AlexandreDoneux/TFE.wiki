@@ -34,7 +34,7 @@ L'ensemble de user stories présentes sont liées à un utilisateur défini dans
 
 - ### [US 15](/AlexandreDoneux/TFE/issues/15) : En tant qu'utilisateur inscrit, j'aimerais archiver un monitoring d'une bière pour garder une trace de ce monitoring et pouvoir le visualiser plus tard.
 
-- ### [US 16](/AlexandreDoneux/TFE/issues/16) : En tant qu'utilisateur inscrit, j'aimerais visualiser l'ensemble des monitorings en cours pour y avoir accès et atteindre les détails par après.
+- ### [US 16](/AlexandreDoneux/TFE/issues/16) : En tant qu'utilisateur inscrit, j'aimerais visualiser l'ensemble des sondes pour voir celles possédant un monitoring et celles n'en possédant pas. 
 
 - ### [US 17](/AlexandreDoneux/TFE/issues/17) : En tant qu'utilisateur inscrit, j'aimerais visualiser l'ensemble des monitorings archivés pour y avoir accès et atteindre les détails par après.
 
