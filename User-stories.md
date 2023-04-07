@@ -40,6 +40,12 @@ L'ensemble de user stories présentes sont liées à un utilisateur défini dans
 
 - ### [US 18](/AlexandreDoneux/TFE/issues/18) : En tant qu'utilisateur inscrit, j'aimerais visualiserais détails liés à un monitoring pour visualiser l'évolution de la fermentation d'une bière.
 
+- ### [US 19](/AlexandreDoneux/TFE/issues/19) : En tant qu'utilisateur inscrit, j'aimerais m'inscrire de manière sécurisée pour protéger mon compte de potentielles attaques.
+
+- ### [US 20](/AlexandreDoneux/TFE/issues/20) : En tant qu'utilisateur inscrit, j'aimerais me connecter de manière sécurisée pour utiliser les fonctionnalités mises en place tout en protégeant mon compte.
+
+- ### [US 21](/AlexandreDoneux/TFE/issues/21) : En tant qu'utilisateur inscrit, j'aimerais pouvoir me déconnecter de mon compte pour me connecter à un autre ou empêcher quelqu'un d'avoir accès à mes fonctionnalités.
+
 
 
 
